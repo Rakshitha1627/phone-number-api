@@ -8,3 +8,4 @@ REST API for Telecom operator to manage customer phone numbers.
 - `POST /api/phone-numbers/{number}/activate` - Activate a phone number
 
 ## Run Application
+./mvnw spring-boot:run
